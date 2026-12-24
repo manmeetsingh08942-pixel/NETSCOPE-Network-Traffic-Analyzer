@@ -1,14 +1,16 @@
-# NETSCOPE – Network Traffic Analyzer
+﻿# NETSCOPE - Network Traffic Analyzer
 
-NETSCOPE is a modern network traffic analysis platform built using Python, FastAPI, React, and SQLite. It provides tools to inspect network packets, monitor live traffic, analyze protocols, identify suspicious activity, and generate security reports.
+**Network Visibility. Security Intelligence.**
 
-## Features
+NETSCOPE is a network traffic analysis platform built using Python, FastAPI, React, and SQLite. It provides packet inspection, live network monitoring, protocol statistics, IP analysis, anomaly detection, and security reporting through a modern web interface.
 
-- **Dashboard:** Network monitoring overview and statistics.
-- **Live Traffic:** Real-time network traffic monitoring.
-- **Packet Analyzer:** Upload and analyze PCAP/PCAPNG files.
+## Key Features
+
+- **Dashboard:** Overview of network activity and monitoring statistics.
+- **Live Traffic Monitoring:** Monitor live network packets.
+- **Packet Analyzer:** Upload and inspect PCAP and PCAPNG files.
 - **Protocol Analysis:** View network protocol statistics.
-- **IP Analyzer:** Analyze source and destination IP addresses.
+- **IP Analyzer:** Examine source and destination IP addresses.
 - **Anomaly Detection:** Identify potentially unusual network activity.
 - **Reports:** Generate and export analysis reports.
 - **Settings:** Manage application preferences.
@@ -18,7 +20,7 @@ NETSCOPE is a modern network traffic analysis platform built using Python, FastA
 
 | Component | Technology |
 |---|---|
-| Frontend | React, Vite, CSS |
+| Frontend | React 19, Vite 8, CSS |
 | Backend | Python, FastAPI |
 | Database | SQLite |
 | Packet Analysis | Scapy |
@@ -28,40 +30,44 @@ NETSCOPE is a modern network traffic analysis platform built using Python, FastA
 ## Project Structure
 
 ```text
-NETSCOPE/
-│
-├── backend/
-│   ├── main.py
-│   └── services/
-│       ├── auth.py
-│       ├── packet_analyzer.py
-│       ├── live_capture.py
-│       ├── report_generator.py
-│       └── tcp_analyzer.py
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   └── App.css
-│   └── package.json
-│
-├── data/
-├── logs/
-├── reports/
-├── tests/
-├── .gitignore
-└── README.md
+NETSCOPE-Network-Traffic-Analyzer/
+â”‚
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ main.py
+â”‚   â””â”€â”€ services/
+â”‚       â”œâ”€â”€ auth.py
+â”‚       â”œâ”€â”€ live_capture.py
+â”‚       â”œâ”€â”€ packet_analyzer.py
+â”‚       â”œâ”€â”€ report_generator.py
+â”‚       â””â”€â”€ tcp_analyzer.py
+â”‚
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ App.jsx
+â”‚   â”‚   â””â”€â”€ App.css
+â”‚   â”œâ”€â”€ package.json
+â”‚   â””â”€â”€ package-lock.json
+â”‚
+â”œâ”€â”€ data/
+â”œâ”€â”€ logs/
+â”œâ”€â”€ reports/
+â”œâ”€â”€ tests/
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 ## Requirements
 
-- Windows 10/11
+Before installation, make sure you have:
+
+- Windows 10 or Windows 11
 - Python 3
 - Node.js and npm
 - Git
-- Npcap for Windows live packet capture
+- Npcap (required for Windows live packet capture)
 
-## Installation
+## Installation Guide
 
 ### 1. Clone the repository
 
@@ -69,7 +75,7 @@ NETSCOPE/
 git clone https://github.com/manmeetsingh08942-pixel/NETSCOPE-Network-Traffic-Analyzer.git
 ```
 
-### 2. Open the project folder
+### 2. Open the project directory
 
 ```powershell
 cd NETSCOPE-Network-Traffic-Analyzer
@@ -81,92 +87,154 @@ cd NETSCOPE-Network-Traffic-Analyzer
 python -m venv .venv
 ```
 
-### 4. Install backend dependencies
+### 4. Install Python dependencies
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install fastapi uvicorn python-multipart scapy
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
 ```
 
-If the project has additional dependencies, install those as well.
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
 
 ### 5. Install frontend dependencies
 
 ```powershell
 cd frontend
-npm install
+npm ci
 ```
 
-## Running NETSCOPE
-
-Run the backend and frontend in two separate PowerShell terminals.
-
-### Terminal 1 – Backend
-
-From the project root:
+After installation, return to the project root:
 
 ```powershell
-cd NETSCOPE-Network-Traffic-Analyzer
+cd ..
+```
+
+## Running the Application
+
+NETSCOPE requires two separate terminal windows.
+
+### Terminal 1 â€“ Start Backend
+
+Open PowerShell in the project root directory:
+
+```powershell
 .\.venv\Scripts\python.exe -m uvicorn backend.main:app --reload
 ```
 
-Backend runs at:
+Backend URL:
 
 http://127.0.0.1:8000
 
-### Terminal 2 – Frontend
+### Terminal 2 â€“ Start Frontend
+
+Open another PowerShell window:
 
 ```powershell
 cd NETSCOPE-Network-Traffic-Analyzer\frontend
 npm run dev
 ```
 
-Frontend runs at:
+Frontend URL:
 
 http://localhost:5173
 
-## API Documentation
+If you are already inside the frontend directory, simply run:
 
-FastAPI Swagger documentation:
+```powershell
+npm run dev
+```
 
-http://127.0.0.1:8000/docs
+## Access the Application
 
-Backend health check:
-
-http://127.0.0.1:8000/api/health
+| Service | URL |
+|---|---|
+| NETSCOPE Web Interface | http://localhost:5173 |
+| Backend API | http://127.0.0.1:8000 |
+| API Documentation | http://127.0.0.1:8000/docs |
+| Backend Health Check | http://127.0.0.1:8000/api/health |
 
 ## Authentication
 
-1. Open the NETSCOPE frontend.
-2. Create a new account.
-3. Log in using your registered credentials.
+1. Open the NETSCOPE web interface.
+2. Create an account using the registration page.
+3. Log in using your credentials.
 4. Access the protected dashboard.
 5. Use the Settings page to sign out.
 
-The application uses SQLite for user and session storage.
+User accounts and sessions are stored in a local SQLite database. The database is initialized automatically by the backend.
 
-## Live Traffic Monitoring
+## Live Network Capture
 
-Live packet capture requires a compatible network interface and Npcap installation on Windows.
+Live traffic monitoring requires:
 
-Administrator permissions may be required. Only monitor networks and traffic that you own or have explicit authorization to analyze.
+- Npcap installed on Windows.
+- A compatible network interface.
+- Appropriate permissions to capture traffic.
 
-## Security Notes
+The current capture implementation uses the `Wi-Fi` interface name. If your adapter has a different name, update the interface setting in `backend/services/live_capture.py`.
 
-- Never upload database files containing user information.
-- Never commit passwords, API keys, or environment secrets.
+Only capture traffic on networks and devices you own or are authorized to monitor.
+
+## Packet Analysis
+
+1. Open the Packet Analyzer module.
+2. Select a supported PCAP or PCAPNG file.
+3. Upload the file for analysis.
+4. Review packet statistics, protocols, IP addresses, and findings.
+
+## Security Considerations
+
+- Never commit user databases or private credentials.
 - Keep `.env`, `.venv`, `node_modules`, and database files out of Git.
+- Use strong passwords.
 - Do not expose the development server publicly without appropriate security configuration.
+- Use network monitoring features only with proper authorization.
+
+## Troubleshooting
+
+**Backend does not start**
+
+Check that you are in the project root and that dependencies are installed:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+**Frontend does not start**
+
+Run:
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+**Live capture does not work**
+
+Check Npcap installation, network interface name, and permissions.
+
+**API is unavailable**
+
+Make sure the backend terminal is running and check:
+
+http://127.0.0.1:8000/api/health
 
 ## Project Purpose
 
-NETSCOPE is a cybersecurity learning and network analysis project designed to demonstrate practical knowledge of network monitoring, packet inspection, API development, and security-focused application development.
+NETSCOPE is a cybersecurity learning and network analysis project demonstrating practical concepts in packet inspection, network monitoring, API development, authentication, and security-focused application development.
 
 ## Author
 
 **Manmeet Singh Mehra**
 
-GitHub: https://github.com/manmeetsingh08942-pixel
+GitHub: [manmeetsingh08942-pixel](https://github.com/manmeetsingh08942-pixel)
+
+## Repository
+
+[NETSCOPE â€“ Network Traffic Analyzer](https://github.com/manmeetsingh08942-pixel/NETSCOPE-Network-Traffic-Analyzer)
 
 ---
 
-**NETSCOPE – Network Visibility. Security Intelligence.**
+**NETSCOPE â€“ Network Visibility. Security Intelligence.**
