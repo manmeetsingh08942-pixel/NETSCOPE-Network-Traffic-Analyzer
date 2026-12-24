@@ -1,6 +1,12 @@
-﻿# NETSCOPE - Network Traffic Analyzer
+# NETSCOPE - Network Traffic Analyzer
 
 **Network Visibility. Security Intelligence.**
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows)
 
 NETSCOPE is a network traffic analysis platform built using Python, FastAPI, React, and SQLite. It provides packet inspection, live network monitoring, protocol statistics, IP analysis, anomaly detection, and security reporting through a modern web interface.
 
@@ -31,30 +37,30 @@ NETSCOPE is a network traffic analysis platform built using Python, FastAPI, Rea
 
 ```text
 NETSCOPE-Network-Traffic-Analyzer/
-â”‚
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ main.py
-â”‚   â””â”€â”€ services/
-â”‚       â”œâ”€â”€ auth.py
-â”‚       â”œâ”€â”€ live_capture.py
-â”‚       â”œâ”€â”€ packet_analyzer.py
-â”‚       â”œâ”€â”€ report_generator.py
-â”‚       â””â”€â”€ tcp_analyzer.py
-â”‚
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ App.jsx
-â”‚   â”‚   â””â”€â”€ App.css
-â”‚   â”œâ”€â”€ package.json
-â”‚   â””â”€â”€ package-lock.json
-â”‚
-â”œâ”€â”€ data/
-â”œâ”€â”€ logs/
-â”œâ”€â”€ reports/
-â”œâ”€â”€ tests/
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+|
+|-- backend/
+|   |-- main.py
+|   |-- services/
+|       |-- auth.py
+|       |-- live_capture.py
+|       |-- packet_analyzer.py
+|       |-- report_generator.py
+|       |-- tcp_analyzer.py
+|
+|-- frontend/
+|   |-- src/
+|   |   |-- App.jsx
+|   |   |-- App.css
+|   |-- package.json
+|   |-- package-lock.json
+|
+|-- data/
+|-- logs/
+|-- reports/
+|-- tests/
+|-- requirements.txt
+|-- .gitignore
+|-- README.md
 ```
 
 ## Requirements
@@ -114,7 +120,7 @@ cd ..
 
 NETSCOPE requires two separate terminal windows.
 
-### Terminal 1 â€“ Start Backend
+### Terminal 1 - Start Backend
 
 Open PowerShell in the project root directory:
 
@@ -126,13 +132,13 @@ Backend URL:
 
 http://127.0.0.1:8000
 
-### Terminal 2 â€“ Start Frontend
+### Terminal 2 - Start Frontend
 
 Open another PowerShell window:
 
 ```powershell
-cd NETSCOPE-Network-Traffic-Analyzer\frontend
-npm run dev
+cd frontend
+npm.cmd run dev
 ```
 
 Frontend URL:
@@ -142,7 +148,7 @@ http://localhost:5173
 If you are already inside the frontend directory, simply run:
 
 ```powershell
-npm run dev
+npm.cmd run dev
 ```
 
 ## Access the Application
@@ -208,7 +214,7 @@ Run:
 ```powershell
 cd frontend
 npm ci
-npm run dev
+npm.cmd run dev
 ```
 
 **Live capture does not work**
@@ -233,8 +239,8 @@ GitHub: [manmeetsingh08942-pixel](https://github.com/manmeetsingh08942-pixel)
 
 ## Repository
 
-[NETSCOPE â€“ Network Traffic Analyzer](https://github.com/manmeetsingh08942-pixel/NETSCOPE-Network-Traffic-Analyzer)
+[NETSCOPE - Network Traffic Analyzer](https://github.com/manmeetsingh08942-pixel/NETSCOPE-Network-Traffic-Analyzer)
 
 ---
 
-**NETSCOPE â€“ Network Visibility. Security Intelligence.**
+**NETSCOPE - Network Visibility. Security Intelligence.**
